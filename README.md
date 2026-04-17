@@ -32,3 +32,9 @@ Configuração e resolução de conflitos de versionamento no Git.
 Manutenção de repositórios remotos no GitHub.
 
 Resolução de problemas de compatibilidade de ambiente (SDK vs Celular).
+
+<img width="1366" height="768" alt="Captura de Tela (820)" src="https://github.com/user-attachments/assets/65cf2c13-6254-468f-a01d-b59a818a97f0" />
+
+
+<img width="1366" height="768" alt="Captura de Tela (819)" src="https://github.com/user-attachments/assets/af0bd449-759c-4be7-aa04-532b8251b1af" />
+
